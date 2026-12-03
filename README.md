@@ -9,6 +9,14 @@ Escribe el activo (EURUSD, NDX, XAUUSD…) y descarga un PDF con todos los pará
 
 Funciona con forex, índices, materias primas y cripto. Perfil: MT5, cuenta en USD, datos históricos clonados a «(EST+07) New York Trading hours, US DST».
 
+## ▶ Abrir ISQX
+
+**[isqx.kikeargandona.com](https://isqx.kikeargandona.com)**: en el ordenador, el móvil o la tablet, sin instalar nada. Escribe el activo, pulsa **Obtener parámetros** y después **Descargar PDF**.
+
+Enlace directo a un activo: `https://isqx.kikeargandona.com/?activo=EURUSD`
+
+Si prefieres usarla en tu equipo o con Claude Code, sigue la instalación.
+
 ## Instalación (3 pasos)
 
 1. Instala [Node.js](https://nodejs.org) 18 o superior. No hace falta nada más.
