@@ -5,6 +5,7 @@
 
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
+import { realpathSync } from "node:fs";
 import { dirname, extname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ErrorUsuario } from "./lib/calculo.mjs";
@@ -76,8 +77,19 @@ export function crearServidor({ fuentes = new Fuentes(), almacen = new Almacen(p
   });
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const puerto = Number(process.env.PORT) || 8000;
-  const host = process.env.HOST || (process.argv.includes("--red") ? "0.0.0.0" : "127.0.0.1");
-  crearServidor().listen(puerto, host, () => console.log(`ISQX ${VERSION} en http://${host === "0.0.0.0" ? "<IP-del-equipo>" : host}:${puerto}`));
+// Arranca si se ejecuta directamente o si lo carga el gestor del alojamiento (ISQX_PROXY=1).
+const esPrincipal = (() => {
+  try { return Boolean(process.argv[1]) && realpathSync(fileURLToPath(import.meta.url)) === realpathSync(process.argv[1]); }
+  catch { return false; }
+})();
+if (esPrincipal || process.env.ISQX_PROXY === "1") {
+  const p = process.env.PORT;
+  const srv = crearServidor();
+  if (p && !/^\d+$/.test(p)) {
+    srv.listen(p, () => console.log(`ISQX ${VERSION} en ${p}`)); // socket del alojamiento
+  } else {
+    const puerto = Number(p) || 8000;
+    const host = process.env.HOST || (process.argv.includes("--red") || process.env.ISQX_PROXY === "1" ? "0.0.0.0" : "127.0.0.1");
+    srv.listen(puerto, host, () => console.log(`ISQX ${VERSION} en http://${host === "0.0.0.0" ? "<IP-del-equipo>" : host}:${puerto}`));
+  }
 }
