@@ -1,0 +1,52 @@
+{
+ "fuente": "muestreo",
+ "generado_utc": "2026-12-03 09:52",
+ "inicio": "2026-11-28",
+ "intervalo_min": 15,
+ "simbolos": {
+  "EURUSD": {
+   "spread": "0.439884",
+   "pip": "0.0001",
+   "muestras": 173,
+   "desde": "2026-11-30",
+   "hasta": "2026-12-03"
+  },
+  "NDX": {
+   "spread": "1.087273",
+   "pip": "1",
+   "muestras": 20,
+   "desde": "2026-12-02",
+   "hasta": "2026-12-03"
+  },
+  "XAUUSD": {
+   "spread": "40",
+   "pip": "0.01",
+   "muestras": 100,
+   "desde": "2026-11-30",
+   "hasta": "2026-12-03"
+  },
+  "XAGUSD": {
+   "spread": "1.63",
+   "pip": "0.01",
+   "muestras": 100,
+   "desde": "2026-11-30",
+   "hasta": "2026-12-03"
+  }
+ },
+ "cierres": {
+  "NDX": {
+   "spread": "1.5",
+   "pip": "1",
+   "cierre_utc": "2026-12-03 21:00",
+   "reabre_utc": "2026-12-03 23:00",
+   "bid": "20000.0",
+   "ask": "20001.5"
+  }
+ },
+ "sin_cotizacion": {
+  "BTCUSD": {
+   "desde": "2026-12-01 19:07",
+   "rondas": 130
+  }
+ }
+}

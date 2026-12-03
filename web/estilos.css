@@ -1,0 +1,38 @@
+/* ISQX · Skill created by Kike Argandona */
+:root { --azul: #2C4D76; --borde: #7A93B2; --cebra: #F4F6FA; --gris: #5F5F5F; --rojo: #9C0006; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #111; background: #fff; line-height: 1.4; }
+header { background: var(--azul); color: #fff; padding: 1.4rem 1rem 1.2rem; text-align: center; }
+header h1 { margin: 0; font-size: 2rem; letter-spacing: .06em; }
+.finalidad { margin: .35rem 0 0; font-size: 1rem; opacity: .95; }
+main { max-width: 1100px; margin: 0 auto; padding: 1.4rem 1rem 2rem; }
+label { display: block; font-weight: bold; color: var(--azul); margin-bottom: .35rem; }
+.fila-form { display: flex; gap: .6rem; flex-wrap: wrap; }
+input { flex: 1 1 14rem; min-width: 0; font-size: 1.1rem; padding: .75rem .8rem; border: 2px solid var(--borde); border-radius: 8px; text-transform: uppercase; }
+input:focus { outline: none; border-color: var(--azul); box-shadow: 0 0 0 3px rgba(44,77,118,.2); }
+button { font-size: 1.05rem; font-weight: bold; padding: .75rem 1.2rem; border: 0; border-radius: 8px; background: var(--azul); color: #fff; cursor: pointer; }
+button:disabled { opacity: .6; cursor: progress; }
+button:focus-visible { outline: 3px solid #9DB4D3; outline-offset: 2px; }
+.ayuda, .nota, .fecha { color: var(--gris); font-size: .85rem; margin: .5rem 0; }
+.estado { min-height: 1.4em; margin: 1rem 0; font-weight: bold; color: var(--azul); }
+.estado.error { color: var(--rojo); }
+#resultado h2 { color: var(--azul); font-size: 1.25rem; margin: .5rem 0 0; }
+#resultado h3 { color: var(--azul); font-size: 1.05rem; margin: 1.2rem 0 .5rem; }
+.tabla-envoltura { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .85rem; }
+th { background: var(--azul); color: #fff; padding: .6rem .4rem; border: 1px solid var(--borde); font-size: .8rem; }
+td { padding: .45rem .5rem; border: 1px solid var(--borde); background: var(--cebra); white-space: nowrap; }
+td.cen { text-align: center; } td.izq { text-align: left; }
+td.sin-dato { color: var(--rojo); font-weight: bold; }
+.descargar { margin: 1.4rem 0 .4rem; width: 100%; max-width: 22rem; font-size: 1.15rem; padding: .9rem 1.2rem; }
+footer { text-align: center; color: var(--gris); font-size: .8rem; font-style: italic; padding: 1rem; border-top: 1px solid #e3e7ee; }
+
+/* Móvil: cada tabla se lee como una ficha (casilla → valor). */
+@media (max-width: 760px) {
+  table thead { display: none; }
+  table, tbody, tr, td { display: block; width: 100%; }
+  td { display: flex; justify-content: space-between; gap: 1rem; white-space: normal; text-align: right !important; border-top: 0; }
+  tr td:first-child { border-top: 1px solid var(--borde); }
+  td::before { content: attr(data-etiqueta); font-weight: bold; color: var(--azul); text-align: left; }
+}

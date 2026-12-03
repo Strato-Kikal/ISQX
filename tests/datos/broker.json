@@ -1,0 +1,183 @@
+{
+ "forex": [
+  {
+   "type": "CFD_FX",
+   "asset": "EURUSD",
+   "assetContract": "EURUSD",
+   "currency": "USD",
+   "contractSize": 100000,
+   "tickValue": 10,
+   "tickSize": 1e-05,
+   "commission": 2.5,
+   "swapLong": -7.5,
+   "swapShort": 1.2,
+   "tripleSwapDay": 4,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  },
+  {
+   "type": "CFD_FX",
+   "asset": "USDJPY",
+   "assetContract": "USDJPY",
+   "currency": "JPY",
+   "contractSize": 100000,
+   "tickValue": 1000,
+   "tickSize": 0.001,
+   "commission": 2.5,
+   "swapLong": 800,
+   "swapShort": -1800,
+   "tripleSwapDay": 4,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  },
+  {
+   "type": "CFD_FX",
+   "asset": "USDCAD",
+   "assetContract": "USDCAD",
+   "currency": "CAD",
+   "contractSize": 100000,
+   "tickValue": 10,
+   "tickSize": 1e-05,
+   "commission": 2.5,
+   "swapLong": 1.5,
+   "swapShort": -6,
+   "tripleSwapDay": 5,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  }
+ ],
+ "indices": [
+  {
+   "type": "CFD_IDX",
+   "asset": "NDX",
+   "assetContract": "NDX",
+   "currency": "USD",
+   "contractSize": 10,
+   "tickValue": 1,
+   "tickSize": 0.1,
+   "commission": 2.75,
+   "swapLong": -40,
+   "swapShort": 18,
+   "tripleSwapDay": 6,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  },
+  {
+   "type": "CFD_IDX",
+   "asset": "GDAXI",
+   "assetContract": "GDAXI",
+   "currency": "EUR",
+   "contractSize": 10,
+   "tickValue": 1,
+   "tickSize": 0.1,
+   "commission": 2.5,
+   "swapLong": -30,
+   "swapShort": 7,
+   "tripleSwapDay": 6,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  },
+  {
+   "type": "CFD_IDX",
+   "asset": "NI225",
+   "assetContract": "NI225",
+   "currency": "JPY",
+   "contractSize": 100,
+   "tickValue": 0.01,
+   "tickSize": 1,
+   "commission": 35,
+   "swapLong": -470,
+   "swapShort": -30,
+   "tripleSwapDay": 6,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  }
+ ],
+ "commodities": [
+  {
+   "type": "CFD_COMM",
+   "asset": "XAUUSD",
+   "assetContract": "XAUUSD",
+   "currency": "USD",
+   "contractSize": 100,
+   "tickValue": 1,
+   "tickSize": 0.01,
+   "commission": 0.0025,
+   "swapLong": -50,
+   "swapShort": 27,
+   "tripleSwapDay": 4,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  },
+  {
+   "type": "CFD_COMM",
+   "asset": "XAGUSD",
+   "assetContract": "XAGUSD",
+   "currency": "USD",
+   "contractSize": 5000,
+   "tickValue": 5,
+   "tickSize": 0.001,
+   "commission": 0.0025,
+   "swapLong": -25,
+   "swapShort": 16,
+   "tripleSwapDay": 4,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  },
+  {
+   "type": "CFD_COMM",
+   "asset": "XTIUSD",
+   "assetContract": "XTIUSD",
+   "currency": "USD",
+   "contractSize": 1000,
+   "tickValue": 10,
+   "tickSize": 0.01,
+   "commission": 0.0025,
+   "swapLong": 15,
+   "swapShort": -30,
+   "tripleSwapDay": 4,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  }
+ ],
+ "crypto": [
+  {
+   "type": "CFD_CRYPTO",
+   "asset": "BTCUSD",
+   "assetContract": "BTCUSD",
+   "currency": "USD",
+   "contractSize": 1,
+   "tickValue": 0.01,
+   "tickSize": 0.01,
+   "commission": 5,
+   "swapLong": -20,
+   "swapShort": -8,
+   "tripleSwapDay": 5,
+   "timezone": "America/New_York",
+   "opentime": "17:05:00",
+   "closetime": "16:55:00"
+  }
+ ],
+ "stocks": [
+  {
+   "asset": "AAPL",
+   "assetContract": "AAPL.US"
+  }
+ ],
+ "updateDate": {
+  "year": 2026,
+  "monthValue": 12,
+  "dayOfMonth": 3,
+  "hour": 10,
+  "minute": 0
+ }
+}

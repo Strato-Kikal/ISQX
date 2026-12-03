@@ -1,0 +1,9 @@
+{
+  "name": "ISQX · Instrumentos de StrategyQuant X",
+  "short_name": "ISQX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2C4D76",
+  "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

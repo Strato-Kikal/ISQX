@@ -1,0 +1,15 @@
+{
+  "name": "isqx",
+  "version": "1.0.0",
+  "description": "ISQX: parámetros de instrumentos de StrategyQuant X para obtener estrategias, en PDF.",
+  "author": "Kike Argandona",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "main": "servidor.mjs",
+  "scripts": {
+    "start": "node servidor.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18.17" }
+}

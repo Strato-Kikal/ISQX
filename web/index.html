@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ISQX: parámetros de instrumentos de StrategyQuant X para obtener estrategias, en PDF.">
+  <meta name="author" content="Kike Argandona">
+  <meta name="theme-color" content="#2C4D76">
+  <title>ISQX · Instrumentos de StrategyQuant X</title>
+  <link rel="icon" href="/icono.svg" type="image/svg+xml">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/estilos.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>ISQX</h1>
+    <p class="finalidad">Crea los instrumentos de StrategyQuant X para obtener tus estrategias.</p>
+  </header>
+
+  <main>
+    <form id="formulario" autocomplete="off">
+      <label for="activo">Activo</label>
+      <div class="fila-form">
+        <input id="activo" name="activo" type="text" inputmode="text" autocapitalize="characters" spellcheck="false"
+               placeholder="EURUSD, NDX, XAUUSD…" maxlength="40" required>
+        <button id="obtener" type="submit">Obtener parámetros</button>
+      </div>
+      <p class="ayuda">Forex, índices, materias primas y cripto. También acepta el ticker de tus datos históricos (p. ej. USATECHIDXUSD).</p>
+    </form>
+
+    <p id="estado" class="estado" role="status" aria-live="polite"></p>
+
+    <section id="resultado" hidden>
+      <h2 id="titulo-resultado"></h2>
+      <p id="fecha" class="fecha"></p>
+      <h3>1. Configuración principal del instrumento</h3>
+      <div class="tabla-envoltura"><table id="t1"></table></div>
+      <p id="nota-spread" class="nota"></p>
+      <h3>2. Comisiones, swaps y rollover</h3>
+      <div class="tabla-envoltura"><table id="t2"></table></div>
+      <button id="descargar" type="button" class="descargar">Descargar PDF</button>
+      <p class="nota">Copia cada valor en el instrumento de StrategyQuant X (Data Manager) y empieza a construir tu estrategia.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Skill created by Kike Argandona · © <span id="anio">2026</span> Kike Argandona</p>
+  </footer>
+</body>
+</html>
